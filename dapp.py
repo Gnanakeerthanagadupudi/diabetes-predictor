@@ -2,7 +2,7 @@ import streamlit as st
 import pickle
 import numpy as np
 
-model = pickle.load(open(r"C:\Users\gnana\diabetes_model.pkl", "rb"))
+model = pickle.load(open("diabetes_model.pkl", "rb"))
 
 st.set_page_config(page_title="Diabetes Risk Predictor", page_icon="🩺", layout="centered")
 
